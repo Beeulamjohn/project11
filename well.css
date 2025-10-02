@@ -1,0 +1,183 @@
+
+.container{
+    width: 100%;
+    height: 80px;
+    background-color: white;
+    display: flex;
+}
+p{
+    margin-left: 90px;
+    padding-top: 20px;
+    
+}
+h3{
+    margin-left: 40px;
+}
+.box{
+    width: 23%;
+    height: 60px;
+    background-color:white;
+    margin-top: 10px;
+    margin-left: 50px;
+     border-style:solid; 
+}
+.container1{
+    width: 100%;
+    height: 450px;
+}
+.container2{
+    width: 100%;
+    height: 250px;
+    background-color: white;
+}
+h2{
+    margin-left: 540px;
+    padding-top: 80px;   
+    font-family: sans-serif;
+}
+h5{
+   margin-left: 290px;  
+   font-family: sans-serif;
+}
+.button1{
+    height:40px;
+   width:190px;
+     
+    margin-left: 450px;
+    background-color:black;
+    color: white;
+}
+.button2{
+   height:40px;
+   width:190px;
+   background-color:black;
+   color: white;  
+}
+.container3{
+    width: 100%;
+    height: 150px;
+    background-color: rgb(233, 233, 230);
+  
+}
+h4{
+    margin-left: 560px;
+    padding-top: 50px;
+    font-size: 25px;
+    font-family: sans-serif;
+}
+h3{
+    font-size: 15px;
+   font-family: sans-serif;
+}
+.container4{
+    width: 100%;
+    height: 400px;
+     background-color: rgb(233, 233, 230);
+     display: flex;
+}
+.form{
+    width: 270px;
+    height: 350px;
+    background-color: black;
+    margin-left: 40px;
+}
+.form2{
+   width: 270px;
+    height: 350px;
+    background-color: black;
+    margin-left: 50px;  
+}
+.form3{
+   width: 270px;
+    height: 350px;
+    background-color: black;
+    margin-left: 50px;  
+}
+.form4{
+   width: 270px;
+    height: 350px;
+    background-color: black;
+    margin-left: 50px;  
+}
+h6{
+    margin-left: 540px;
+    font-size: 15px;
+    font-family: sans-serif;
+}
+h1{
+    color: white;
+    font-size: 27px;
+    padding-top: 100px;
+    margin-left: 50px;
+    font-family: sans-serif;
+}
+.header{
+    margin-left: 220px;
+}
+.container5{
+    width: 100%;
+    height: 600px;
+    background-color: rgb(235, 241, 241);
+    
+}
+.form5{
+    width: 600px;
+    height: 480px;
+    
+    font-family: sans-serif;
+    font-weight: bold;
+
+}
+.container6{
+    display: flex;
+}
+.image2{
+    margin-left: 150px;
+}
+.container7{
+    width: 100%;
+    height: 300px;
+    background-image: url("Abco.png");
+}
+.container8{
+    width: 100%;
+    height: 250px;
+    background-color: black;
+}
+.texting{
+    color: white;
+    margin-left: 500px;
+    padding-top: 90px;
+    
+}
+.logos{
+    margin-left:580px ;
+    margin-top: 20px;
+}
+.texting2{
+    color: white;
+    margin-left: 370px;
+   margin-top: 20px;
+   font-family: sans-serif;
+}    
+.h1andp{
+    margin-left: 410px;
+    padding-top: 80px;
+    font-size: 30px;
+    font-family: sans-serif;
+}
+.texting3{
+    margin-left: 390px;
+    padding-top: 20px;
+    font-size: 17px;
+    font-family: sans-serif;
+}
+.button3{
+    width: 170px;  
+    height: 40px;
+    background-color: black;
+    color: white;
+    border-color: white;
+    margin-left: 170px; 
+    margin-top: 10px;
+}
