@@ -66,7 +66,7 @@ This project is a **static website** built using **HTML and CSS**. It represents
 * Custom package details
 * Wellness specialization boxes
 * Footer with contact & social media icons
-* Health and wealth
+* Health and wealth.mkv
   
 
 ---
